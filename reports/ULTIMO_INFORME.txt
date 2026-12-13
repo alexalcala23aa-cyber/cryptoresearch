@@ -1,6 +1,6 @@
 CRYPTORESEARCH AI — INFORME DE OBSERVACIÓN
 ==========================================================
-Generado: 2026-12-13 09:53:31 UTC
+Generado: 2026-12-13 13:31:44 UTC
 Marco temporal: 4h
 Modo: EDUCATIVO / SOLO DATOS PÚBLICOS / SIN ÓRDENES
 
@@ -18,101 +18,101 @@ DETALLE POR ACTIVO
 ----------------------------------------------------------
 
 [BTC/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 48,632.70000000
+Último cierre de vela cerrada: 47,659.90000000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 47,680.01582109 | EMA50: 48,692.80104281 | EMA200: 58,431.05637448
-RSI(14): 69.31 | ATR(14): 737.68571429
-Volumen relativo: 0.84x
-Soporte de referencia: 44,810.00000000
+EMA20: 47,678.10002861 | EMA50: 48,652.30099346 | EMA200: 58,330.74483778
+RSI(14): 59.88 | ATR(14): 738.72142857
+Volumen relativo: 0.38x
+Soporte de referencia: 45,508.30000000
 Resistencia de referencia: 51,077.80000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [ETH/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 1,492.41000000
+Último cierre de vela cerrada: 1,474.36000000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 1,462.41084091 | EMA50: 1,477.86857195 | EMA200: 1,709.95329104
-RSI(14): 65.69 | ATR(14): 22.38785714
-Volumen relativo: 0.91x
-Soporte de referencia: 1,400.63000000
+EMA20: 1,463.54885606 | EMA50: 1,477.73130604 | EMA200: 1,707.53216059
+RSI(14): 58.21 | ATR(14): 22.03428571
+Volumen relativo: 0.27x
+Soporte de referencia: 1,401.45000000
 Resistencia de referencia: 1,541.45000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [SOL/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 58.20000000
+Último cierre de vela cerrada: 57.44000000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 58.19816221 | EMA50: 60.16613206 | EMA200: 70.30506351
-RSI(14): 51.78 | ATR(14): 1.00714286
-Volumen relativo: 0.69x
+EMA20: 58.12595629 | EMA50: 60.05922530 | EMA200: 70.16040209
+RSI(14): 46.91 | ATR(14): 0.98285714
+Volumen relativo: 0.47x
 Soporte de referencia: 55.92000000
 Resistencia de referencia: 66.00000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [XRP/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.79261000
+Último cierre de vela cerrada: 0.78200000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 0.78440673 | EMA50: 0.79948695 | EMA200: 0.92497167
-RSI(14): 58.84 | ATR(14): 0.01038000
-Volumen relativo: 0.79x
-Soporte de referencia: 0.74456000
+EMA20: 0.78417752 | EMA50: 0.79880152 | EMA200: 0.92338345
+RSI(14): 51.56 | ATR(14): 0.01040786
+Volumen relativo: 0.51x
+Soporte de referencia: 0.75991000
 Resistencia de referencia: 0.83400000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [ADA/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.12553600
+Último cierre de vela cerrada: 0.12373400
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 0.12571728 | EMA50: 0.12863241 | EMA200: 0.14708469
-RSI(14): 55.97 | ATR(14): 0.00204029
-Volumen relativo: 0.52x
+EMA20: 0.12552840 | EMA50: 0.12844034 | EMA200: 0.14682447
+RSI(14): 46.86 | ATR(14): 0.00204321
+Volumen relativo: 0.37x
 Soporte de referencia: 0.12222400
 Resistencia de referencia: 0.13348400
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [DOGE/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.04904200
+Último cierre de vela cerrada: 0.04807500
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 0.04791951 | EMA50: 0.04907212 | EMA200: 0.05672871
-RSI(14): 70.67 | ATR(14): 0.00075846
-Volumen relativo: 1.13x
+EMA20: 0.04793432 | EMA50: 0.04903302 | EMA200: 0.05662803
+RSI(14): 57.19 | ATR(14): 0.00078549
+Volumen relativo: 0.97x
 Soporte de referencia: 0.04592400
 Resistencia de referencia: 0.05110040
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [LTC/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 40.17000000
+Último cierre de vela cerrada: 40.16000000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 38.13462411 | EMA50: 37.50129223 | EMA200: 42.22873064
-RSI(14): 77.59 | ATR(14): 1.17000000
-Volumen relativo: 1.18x
-Soporte de referencia: 32.84000000
+EMA20: 38.32751706 | EMA50: 37.60556201 | EMA200: 42.20368533
+RSI(14): 75.98 | ATR(14): 1.15857143
+Volumen relativo: 0.38x
+Soporte de referencia: 33.72000000
 Resistencia de referencia: 40.65000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [LINK/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 7.27032000
+Último cierre de vela cerrada: 7.21122000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 7.23820129 | EMA50: 7.49408291 | EMA200: 8.73419606
-RSI(14): 55.40 | ATR(14): 0.13141071
-Volumen relativo: 0.33x
-Soporte de referencia: 6.85000000
+EMA20: 7.23563164 | EMA50: 7.48299111 | EMA200: 8.71741504
+RSI(14): 56.11 | ATR(14): 0.12260714
+Volumen relativo: 0.17x
+Soporte de referencia: 6.90178000
 Resistencia de referencia: 7.75888000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [AVAX/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 5.85200000
+Último cierre de vela cerrada: 5.84200000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 5.73670121 | EMA50: 5.78610781 | EMA200: 6.67488606
-RSI(14): 69.70 | ATR(14): 0.10014286
-Volumen relativo: 0.80x
-Soporte de referencia: 5.49600000
+EMA20: 5.74672967 | EMA50: 5.78830098 | EMA200: 6.66706804
+RSI(14): 67.18 | ATR(14): 0.09792857
+Volumen relativo: 0.23x
+Soporte de referencia: 5.52000000
 Resistencia de referencia: 5.97700000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [DOT/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.55830000
+Último cierre de vela cerrada: 0.55170000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 0.54190641 | EMA50: 0.54979166 | EMA200: 0.66787684
-RSI(14): 62.21 | ATR(14): 0.01232857
-Volumen relativo: 0.42x
+EMA20: 0.54283914 | EMA50: 0.54986659 | EMA200: 0.66652352
+RSI(14): 57.58 | ATR(14): 0.01215000
+Volumen relativo: 0.44x
 Soporte de referencia: 0.50840000
 Resistencia de referencia: 0.56000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
