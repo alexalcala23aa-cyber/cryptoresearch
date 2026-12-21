@@ -1,6 +1,6 @@
 CRYPTORESEARCH AI — INFORME DE OBSERVACIÓN
 ==========================================================
-Generado: 2026-12-21 05:03:57 UTC
+Generado: 2026-12-21 09:06:06 UTC
 Marco temporal: 4h
 Modo: EDUCATIVO / SOLO DATOS PÚBLICOS / SIN ÓRDENES
 
@@ -18,101 +18,101 @@ DETALLE POR ACTIVO
 ----------------------------------------------------------
 
 [BTC/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 45,546.40000000
+Último cierre de vela cerrada: 45,939.10000000
 Tendencia EMA20/50/200: BAJISTA
-EMA20: 46,190.81723252 | EMA50: 46,347.54469208 | EMA200: 53,923.99778167
-RSI(14): 47.95 | ATR(14): 799.06428571
-Volumen relativo: 0.71x
+EMA20: 46,166.84416276 | EMA50: 46,331.53504515 | EMA200: 53,837.80772068
+RSI(14): 52.39 | ATR(14): 808.31428571
+Volumen relativo: 0.63x
 Soporte de referencia: 42,450.80000000
 Resistencia de referencia: 47,445.40000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [ETH/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 1,503.48000000
+Último cierre de vela cerrada: 1,522.76000000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 1,516.53005245 | EMA50: 1,484.76389513 | EMA200: 1,606.79510097
-RSI(14): 51.15 | ATR(14): 38.03714286
-Volumen relativo: 0.99x
+EMA20: 1,517.12338079 | EMA50: 1,486.25377915 | EMA200: 1,605.25160315
+RSI(14): 51.70 | ATR(14): 36.26571429
+Volumen relativo: 0.38x
 Soporte de referencia: 1,303.00000000
 Resistencia de referencia: 1,588.50000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [SOL/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 58.94000000
+Último cierre de vela cerrada: 59.13000000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 58.82181897 | EMA50: 58.24647401 | EMA200: 65.07225224
-RSI(14): 59.71 | ATR(14): 1.21071429
-Volumen relativo: 0.59x
+EMA20: 58.85116955 | EMA50: 58.28112656 | EMA200: 65.00127025
+RSI(14): 60.34 | ATR(14): 1.14785714
+Volumen relativo: 0.29x
 Soporte de referencia: 52.92000000
 Resistencia de referencia: 61.52000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [XRP/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.76535000
+Último cierre de vela cerrada: 0.76952000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 0.77744415 | EMA50: 0.77552654 | EMA200: 0.85888811
-RSI(14): 46.49 | ATR(14): 0.01453571
-Volumen relativo: 0.65x
+EMA20: 0.77668947 | EMA50: 0.77529082 | EMA200: 0.85777575
+RSI(14): 49.67 | ATR(14): 0.01407643
+Volumen relativo: 0.28x
 Soporte de referencia: 0.71410000
 Resistencia de referencia: 0.80214000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [ADA/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.13051400
+Último cierre de vela cerrada: 0.12997600
 Tendencia EMA20/50/200: MIXTA
-EMA20: 0.13090340 | EMA50: 0.12853211 | EMA200: 0.13866096
-RSI(14): 52.28 | ATR(14): 0.00246164
-Volumen relativo: 0.92x
+EMA20: 0.13081508 | EMA50: 0.12858876 | EMA200: 0.13854908
+RSI(14): 46.25 | ATR(14): 0.00237821
+Volumen relativo: 0.24x
 Soporte de referencia: 0.11645200
 Resistencia de referencia: 0.13605700
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [DOGE/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.04807370
+Último cierre de vela cerrada: 0.04845750
 Tendencia EMA20/50/200: MIXTA
-EMA20: 0.04851484 | EMA50: 0.04784587 | EMA200: 0.05282662
-RSI(14): 53.91 | ATR(14): 0.00114291
-Volumen relativo: 0.65x
+EMA20: 0.04850938 | EMA50: 0.04786986 | EMA200: 0.05277238
+RSI(14): 53.66 | ATR(14): 0.00110729
+Volumen relativo: 0.23x
 Soporte de referencia: 0.04256500
 Resistencia de referencia: 0.05109240
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [LTC/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 42.72000000
+Último cierre de vela cerrada: 42.46000000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 42.54830859 | EMA50: 41.19616348 | EMA200: 41.85881231
-RSI(14): 58.40 | ATR(14): 0.90000000
-Volumen relativo: 0.46x
+EMA20: 42.53989824 | EMA50: 41.24573336 | EMA200: 41.85488938
+RSI(14): 55.44 | ATR(14): 0.88357143
+Volumen relativo: 0.35x
 Soporte de referencia: 38.37000000
 Resistencia de referencia: 44.36000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [LINK/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 7.78624000
+Último cierre de vela cerrada: 7.84984000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 7.76732918 | EMA50: 7.57602290 | EMA200: 8.25108801
-RSI(14): 51.28 | ATR(14): 0.14341571
-Volumen relativo: 0.33x
+EMA20: 7.77518735 | EMA50: 7.58676131 | EMA200: 8.24697899
+RSI(14): 50.92 | ATR(14): 0.13768429
+Volumen relativo: 0.21x
 Soporte de referencia: 6.70083000
 Resistencia de referencia: 8.08304000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [AVAX/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 5.91300000
+Último cierre de vela cerrada: 5.94000000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 5.98640346 | EMA50: 5.89373396 | EMA200: 6.36905721
-RSI(14): 42.22 | ATR(14): 0.09635714
-Volumen relativo: 0.46x
+EMA20: 5.98198409 | EMA50: 5.89555220 | EMA200: 6.36413348
+RSI(14): 40.43 | ATR(14): 0.09292857
+Volumen relativo: 0.33x
 Soporte de referencia: 5.42900000
 Resistencia de referencia: 6.21000000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
 
 [DOT/USD]  OBSERVACIÓN
-Último cierre de vela cerrada: 0.57870000
+Último cierre de vela cerrada: 0.57110000
 Tendencia EMA20/50/200: MIXTA
-EMA20: 0.58207711 | EMA50: 0.56985037 | EMA200: 0.62716171
-RSI(14): 47.54 | ATR(14): 0.01055000
-Volumen relativo: 0.40x
+EMA20: 0.58103167 | EMA50: 0.56989944 | EMA200: 0.62636678
+RSI(14): 39.18 | ATR(14): 0.01046429
+Volumen relativo: 0.49x
 Soporte de referencia: 0.51840000
 Resistencia de referencia: 0.60350000
 Lectura: No se confirma un cierre por encima del máximo del periodo observado.
